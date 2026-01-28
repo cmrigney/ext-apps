@@ -1,0 +1,12 @@
+name: transcript
+type: server
+title: Transcript Viewer
+description: Audio/video transcript viewer with synchronized playback
+image: crigneydocker/transcript-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: transcribe
+    title: Transcribe Speech
+    description: Opens a live speech transcription interface using the Web Speech API.

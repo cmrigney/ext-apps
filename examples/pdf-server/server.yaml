@@ -1,0 +1,27 @@
+name: pdf
+type: server
+title: PDF Viewer
+description: PDF document viewer and renderer with zoom and navigation controls
+image: crigneydocker/pdf-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: list_pdfs
+    title: list_pdfs
+    description: List available PDFs that can be displayed
+  - name: read_pdf_bytes
+    title: Read PDF Bytes
+    description: Read a range of bytes from a PDF (max 512KB per request)
+  - name: display_pdf
+    title: Display PDF
+    description: "Display an interactive PDF viewer.
+
+
+      Accepts:
+
+      - Local files explicitly added to the server (use list_pdfs to see available files)
+
+      - Remote PDFs from: agrirxiv.org, arxiv.org, chemrxiv.org, edarxiv.org, engrxiv.org,
+      hal.science, osf.io, psyarxiv.com, ssrn.com, biorxiv.org, eartharxiv.org, medrxiv.org,
+      preprints.org, researchsquare.com, sportarxiv.org, zenodo.org"

@@ -1,0 +1,17 @@
+name: sheet-music
+type: server
+title: Sheet Music
+description: Musical notation renderer using ABC notation format
+image: crigneydocker/sheet-music-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: play-sheet-music
+    title: Play Sheet Music
+    description:
+      Plays music from ABC notation with audio playback and visual sheet
+      music. Use this to compose original songs (for birthdays, holidays, or any occasion)
+      or perform well-known tunes (folk songs, nursery rhymes, hymns, classical melodies).
+      For accurate renditions of well-known tunes, look up the ABC notation from abcnotation.com
+      or thesession.org rather than recalling from memory.

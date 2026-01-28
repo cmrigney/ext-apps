@@ -1,0 +1,12 @@
+name: integration
+type: server
+title: Integration Demo
+description: Demonstrates integration between multiple MCP servers
+image: crigneydocker/integration-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-time
+    title: Get Time
+    description: Returns the current server time.

@@ -1,0 +1,14 @@
+name: customer-segmentation
+type: server
+title: Customer Segmentation
+description: Customer segmentation analysis with interactive charts
+image: crigneydocker/customer-segmentation-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-customer-data
+    title: Get Customer Data
+    description:
+      Returns customer data with segment information for visualization. Optionally
+      filter by segment.

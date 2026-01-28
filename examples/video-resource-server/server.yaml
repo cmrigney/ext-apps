@@ -1,0 +1,26 @@
+name: video-resource
+type: server
+title: Video Player
+description: Video playback with controls for local and streaming media
+image: crigneydocker/video-resource-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: play_video
+    title: Play Video via Resource
+    description: "Play a video loaded via MCP resource.
+
+      Available videos:
+
+      - bunny-1mb: 1MB
+
+      - bunny-5mb: 5MB
+
+      - bunny-10mb: 10MB
+
+      - bunny-20mb: 20MB
+
+      - bunny-30mb: 30MB
+
+      - bunny-150mb: ~150MB (full 1080p)"

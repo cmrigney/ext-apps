@@ -1,0 +1,18 @@
+name: qr
+type: server
+title: QR Code Generator
+description: Generates QR codes from text input with customizable size and colors
+image: crigneydocker/qr-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: generate_qr
+    title: generate_qr
+    description:
+      "Generate a QR code from text.\n\n    Args:\n        text: The text/URL\
+      \ to encode\n        box_size: Size of each box in pixels (default: 10)\n    \
+      \    border: Border size in boxes (default: 4)\n        error_correction: Error\
+      \ correction level - L(7%), M(15%), Q(25%), H(30%)\n        fill_color: Foreground\
+      \ color (hex like #FF0000 or name like red)\n        back_color: Background color\
+      \ (hex like #FFFFFF or name like white)\n    "

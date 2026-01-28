@@ -1,0 +1,14 @@
+name: scenario-modeler
+type: server
+title: Scenario Modeler
+description: Financial scenario modeling with interactive charts and what-if analysis
+image: crigneydocker/scenario-modeler-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-scenario-data
+    title: Get Scenario Data
+    description:
+      Returns SaaS scenario templates and optionally computes custom projections
+      for given inputs

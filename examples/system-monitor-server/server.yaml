@@ -1,0 +1,17 @@
+name: system-monitor
+type: server
+title: System Monitor
+description: Real-time system monitoring with live performance metrics
+image: crigneydocker/system-monitor-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-system-stats
+    title: Get System Stats
+    description:
+      Returns current system statistics including per-core CPU usage, memory,
+      and system info.
+  - name: refresh-stats
+    title: Refresh Stats
+    description: Refresh system statistics (app-only, for polling)

@@ -1,0 +1,14 @@
+name: cohort-heatmap
+type: server
+title: Cohort Heatmap
+description: User cohort analysis with interactive heatmap visualization
+image: crigneydocker/cohort-heatmap-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-cohort-data
+    title: Get Cohort Retention Data
+    description:
+      Returns cohort retention heatmap data showing customer retention over
+      time by signup month

@@ -1,0 +1,52 @@
+name: say
+type: server
+title: Text-to-Speech
+description: Streaming TTS with Pocket TTS and karaoke-style text highlighting
+image: crigneydocker/say-server:latest
+longLived: true
+env: []
+secrets: []
+tools:
+  - name: list_voices
+    title: list_voices
+    description:
+      "List available TTS voices.\n\n    Returns the predefined voice names\
+      \ that can be used with the say tool.\n    You can also use HuggingFace URLs (hf://kyutai/tts-voices/...)\
+      \ or local file paths.\n    "
+  - name: say
+    title: say
+    description:
+      "Speak English text aloud using text-to-speech.\n\n    Use when the\
+      \ user wants text read or spoken aloud:\n    - \"say ...\", \"speak ...\", \"\
+      read ... out loud\"\n    - \"...; say it\", \"...; read it to me\", \"...; speak\
+      \ it\"\n    - \"narrate ...\", \"read this aloud\"\n\n    Audio streams in real-time\
+      \ as text is provided.\n    Use list_voices() for voice options.\n\n    Note:\
+      \ English only. Non-English text may produce poor or garbled results.\n    "
+  - name: create_tts_queue
+    title: create_tts_queue
+    description:
+      "Create a TTS generation queue. Returns queue_id and sample_rate.\n\
+      \n    Args:\n        voice: Voice to use (cosette, alba, brenda, etc.)\n    "
+  - name: add_tts_text
+    title: add_tts_text
+    description:
+      "Add text to a TTS queue.\n\n    Args:\n        queue_id: The queue\
+      \ ID from create_tts_queue\n        text: Text to add (incremental, not cumulative)\n\
+      \    "
+  - name: end_tts_queue
+    title: end_tts_queue
+    description:
+      "Signal that no more text will be sent to a queue.\n\n    Args:\n \
+      \       queue_id: The queue ID from create_tts_queue\n    "
+  - name: cancel_tts_queue
+    title: cancel_tts_queue
+    description:
+      "Cancel and cleanup a TTS queue. Use before creating a new queue to\
+      \ avoid overlapping playback.\n\n    Args:\n        queue_id: The queue ID from\
+      \ create_tts_queue\n    "
+  - name: poll_tts_audio
+    title: poll_tts_audio
+    description:
+      "Poll for available audio chunks from a TTS queue.\n\n    Returns base64-encoded\
+      \ audio chunks with timing metadata.\n    Call repeatedly until done=true.\n\n\
+      \    Args:\n        queue_id: The queue ID from create_tts_queue\n    "

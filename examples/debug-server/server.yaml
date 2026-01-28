@@ -1,0 +1,22 @@
+name: debug
+type: server
+title: Debug Tools
+description: Debug MCP App Server for testing all SDK capabilities
+image: crigneydocker/debug-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: debug-tool
+    title: Debug Tool
+    description:
+      Comprehensive debug tool for testing MCP Apps SDK. Configure content
+      types, error simulation, delays, and more.
+  - name: debug-refresh
+    title: Refresh Debug Info
+    description: App-only tool for polling server state. Not visible to the model.
+  - name: debug-log
+    title: Log to File
+    description:
+      App-only tool for logging events to the server log file. Not visible
+      to the model.

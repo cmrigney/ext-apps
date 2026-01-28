@@ -1,0 +1,14 @@
+name: budget-allocator
+type: server
+title: Budget Allocator
+description: Budget allocator MCP App Server with interactive visualization
+image: crigneydocker/budget-allocator-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-budget-data
+    title: Get Budget Data
+    description:
+      Returns budget configuration with 24 months of historical allocations
+      and industry benchmarks by company stage

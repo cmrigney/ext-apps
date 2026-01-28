@@ -1,0 +1,12 @@
+name: wiki-explorer
+type: server
+title: Wiki Explorer
+description: Wikipedia article explorer with search and navigation
+image: crigneydocker/wiki-explorer-server:latest
+longLived: false
+env: []
+secrets: []
+tools:
+  - name: get-first-degree-links
+    title: Get First-Degree Links
+    description: Returns all Wikipedia pages that the given page links to directly.
